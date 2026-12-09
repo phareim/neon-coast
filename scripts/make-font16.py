@@ -63,7 +63,14 @@ fb.setupCharacterMap(cmap)
 fb.setupGlyf(outlines)
 fb.setupHorizontalMetrics({n: (widths[n], 0) for n in names})
 fb.setupHorizontalHeader(ascent=1300, descent=-100, lineGap=0)
-fb.setupNameTable({'familyName': 'Neon Pixel 16', 'styleName': 'Regular'})
+fb.setupNameTable({
+    'familyName': 'Neon Pixel 16',
+    'styleName': 'Regular',
+    'uniqueFontIdentifier': 'NeonCoast:NeonPixel16-Regular:1.0',
+    'fullName': 'Neon Pixel 16',
+    'version': 'Version 1.000',
+    'psName': 'NeonPixel16-Regular',
+})
 fb.setupOS2(version=4, sTypoAscender=1300, sTypoDescender=-100, sTypoLineGap=0,
             usWinAscent=1500, usWinDescent=200, sCapHeight=1200, sxHeight=1200,
             fsSelection=0x40 | 0x80)

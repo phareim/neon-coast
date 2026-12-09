@@ -61,9 +61,17 @@ fb.setupCharacterMap(cmap)
 fb.setupGlyf(outlines)
 fb.setupHorizontalMetrics({n: (widths[n], 0) for n in names})
 fb.setupHorizontalHeader(ascent=875, descent=-125, lineGap=0)
-fb.setupNameTable({'familyName': 'Neon Pixel', 'styleName': 'Regular'})
+fb.setupNameTable({
+    'familyName': 'Neon Pixel',
+    'styleName': 'Regular',
+    'uniqueFontIdentifier': 'NeonCoast:NeonPixel-Regular:1.0',
+    'fullName': 'Neon Pixel',
+    'version': 'Version 1.000',
+    'psName': 'NeonPixel-Regular',
+})
 fb.setupOS2(version=4, sTypoAscender=875, sTypoDescender=-125, sTypoLineGap=0,
-            usWinAscent=1000, usWinDescent=125, fsSelection=0x40 | 0x80)
+            usWinAscent=1000, usWinDescent=125, sCapHeight=875, sxHeight=875,
+            fsSelection=0x40 | 0x80)
 fb.setupPost()
 fb.save(dst + '.ttf')
 for flavor in ('woff', 'woff2'):
